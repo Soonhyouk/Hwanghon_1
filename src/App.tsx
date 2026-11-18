@@ -410,11 +410,11 @@ export default function App() {
   }, [zoneSearch, zoneDiffFilter]);
 
   // Promo text
-  const promoText = `2.0 하자.지향 황혼서버 11월 13일 시즌3 오픈! 18시 오대기 19시 오픈!!!
+  const promoText = `2.0 하자.지향 황혼서버 11월 13일 시즌3 오픈! 
 
 ** 중요** 제발 빡센 농사꾼이 될 자신이 없다면 아예 다운받지마세요
-팀, 단체 지원같은거 물어보지마세요. 없습니다.
-그냥 와서 단체로 같이 보스잡으면 장비 충분히 맞추니 시간들여서 게임하세요. 돈써서 서버먹을거란 생각 버리세요.
+단체 / 초반 레벨 45 및 7검4셋 지원!!!! 바로 전투 참여!!! 
+관심있으신분은 접속 후 텔레로 문의주세요
 
 시간과 끈기만이 살길이다!!!
 
@@ -602,7 +602,7 @@ export default function App() {
             className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border-2 border-amber-400/90 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 text-sm sm:text-base font-extrabold text-amber-950 mb-6 shadow-md shadow-amber-500/15 backdrop-blur-sm"
           >
             <Sparkles size={18} className="text-amber-600 animate-spin shrink-0" style={{ animationDuration: '8s' }} />
-            <span className="font-mono tracking-wide">11월 13일 시즌3 오픈! 18시 오대기 19시 오픈!!!</span>
+            <span className="font-mono tracking-wide">11월 13일 시즌3 오픈!</span>
           </motion.div>
 
           <motion.h1
@@ -636,8 +636,8 @@ export default function App() {
                   🚨 <span className="text-rose-900 font-black">** 중요**</span> 제발 빡센 농사꾼이 될 자신이 없다면 아예 다운받지마세요
                 </p>
                 <div className="pt-1.5 border-t border-rose-300 text-xs sm:text-sm text-rose-900 font-extrabold leading-relaxed space-y-1">
-                  <p>팀, 단체 지원같은거 물어보지마세요. 없습니다.</p>
-                  <p>그냥 와서 단체로 같이 보스잡으면 장비 충분히 맞추니 시간들여서 게임하세요. 돈써서 서버먹을거란 생각 버리세요.</p>
+                  <p>단체 / 초반 레벨 45 및 7검4셋 지원!!!! 바로 전투 참여!!!</p>
+                  <p>관심있으신분은 접속 후 텔레로 문의주세요</p>
                 </div>
               </div>
             </div>
