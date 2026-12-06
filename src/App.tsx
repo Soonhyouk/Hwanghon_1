@@ -306,11 +306,10 @@ interface DownloadItem {
 const DOWNLOAD_LINKS: DownloadItem[] = [
   {
     label: "클라이언트 종합 다운로드",
-    url: "https://file.kiwi/ca009e58#g1A8guSiWTnyVTBziTaPQQ",
     size: "2.3 GB",
     primary: true,
-    speed: "초고속 클라우드 다운로드 (FileKiwi)",
-    availability: "다운로드 가능"
+    speed: "초고속 클라우드 다운로드 (12월 10일 오픈 예정)",
+    availability: "12월 10일 다운로드 가능"
   },
 ];
 
@@ -318,15 +317,15 @@ const SERVER_STATS = [
   { label: "경험치 배율", value: "x10", sub: "EXP RATE", desc: "안정적인 성장 밸런스" },
   { label: "아이템 드랍", value: "x1", sub: "DROP RATE", desc: "득템의 손맛과 가치 보존" },
   { label: "아데나 배율", value: "x1", sub: "GOLD RATE", desc: "탄탄하고 공정한 경제" },
-  { label: "서버 시즌", value: "Season 3", sub: "SEASON 3", desc: "" },
+  { label: "서버 시즌", value: "Season 4", sub: "SEASON 4", desc: "" },
 ];
 
 const NOTICES: Notice[] = [
   {
-    date: "2026.11.13",
+    date: "2026.12.11",
     tag: "공지",
-    title: "황혼서버 11월 13일 시즌3 정식 오픈 안내 (18시 오대기 / 19시 오픈)",
-    content: "11월 13일 시즌3 18시 오대기 19시 오픈!!!\n\n문의 사항은 운영자 개인 텔레그램(@Twilighthwanghon)으로 연락 부탁드립니다."
+    title: "황혼서버 12월 11일 시즌4 정식 오픈 안내",
+    content: "12월 11일 시즌4 오픈!!!\n\n문의 사항은 운영자 개인 텔레그램(@Twilighthwanghon)으로 연락 부탁드립니다."
   },
 ];
 
@@ -410,11 +409,10 @@ export default function App() {
   }, [zoneSearch, zoneDiffFilter]);
 
   // Promo text
-  const promoText = `2.0 하자.지향 황혼서버 11월 13일 시즌3 오픈! 
+  const promoText = `2.0 하자.지향 황혼서버 12월 11일 시즌4 오픈! 
 
 ** 중요** 제발 빡센 농사꾼이 될 자신이 없다면 아예 다운받지마세요
-단체 / 초반 레벨 45 및 7검4셋 지원!!!! 바로 전투 참여!!! 
-관심있으신분은 접속 후 텔레로 문의주세요
+단체 문의 사절. 단체로 와서 혈맹을 만들고 팀으로 같이 보스를 잡고 즐기시면 됩니다.
 
 시간과 끈기만이 살길이다!!!
 
@@ -429,7 +427,7 @@ export default function App() {
 칼렉, 길렉 등 기존 2.0 서버에서 자주 발생했던 불편 사항 개선
 자동사냥 시스템 지원
 (손사냥이 더욱 높은 효율을 가질 수 있도록 설계)
-장기 운영을 목표로 하는 반하자.지향 서버
+장기 운영을 목표로 하는 하자.지향 서버
 단기간에 모든 것을 얻기보다,
 하루하루 성장하며 장비를 맞춰가는 재미를 추구합니다.
 린클의 지루함과 식상함을 덜어내기 위해 신기하고 다양한 개별 아이템 및 세트 아이템들 대기중!!
@@ -602,7 +600,7 @@ export default function App() {
             className="inline-flex items-center gap-2.5 px-6 py-2.5 rounded-full border-2 border-amber-400/90 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 text-sm sm:text-base font-extrabold text-amber-950 mb-6 shadow-md shadow-amber-500/15 backdrop-blur-sm"
           >
             <Sparkles size={18} className="text-amber-600 animate-spin shrink-0" style={{ animationDuration: '8s' }} />
-            <span className="font-mono tracking-wide">11월 13일 시즌3 오픈!</span>
+            <span className="font-mono tracking-wide">12월 11일 시즌4 오픈!</span>
           </motion.div>
 
           <motion.h1
@@ -636,8 +634,7 @@ export default function App() {
                   🚨 <span className="text-rose-900 font-black">** 중요**</span> 제발 빡센 농사꾼이 될 자신이 없다면 아예 다운받지마세요
                 </p>
                 <div className="pt-1.5 border-t border-rose-300 text-xs sm:text-sm text-rose-900 font-extrabold leading-relaxed space-y-1">
-                  <p>단체 / 초반 레벨 45 및 7검4셋 지원!!!! 바로 전투 참여!!!</p>
-                  <p>관심있으신분은 접속 후 텔레로 문의주세요</p>
+                  <p>단체 문의 사절. 단체로 와서 혈맹을 만들고 팀으로 보스를 잡고 즐기시면 됩니다</p>
                 </div>
               </div>
             </div>
@@ -651,14 +648,12 @@ export default function App() {
             className="flex flex-col sm:flex-row justify-center gap-3.5 mb-10"
           >
             <a
-              href="https://file.kiwi/ca009e58#g1A8guSiWTnyVTBziTaPQQ"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#download"
               className="flex items-center justify-center gap-2.5 px-6 py-3.5 font-black text-sm sm:text-base rounded-xl bg-gradient-to-r from-[#ffe082] via-[#f5be38] to-[#d49818] text-[#1e1302] hover:brightness-105 transition-all shadow-lg shadow-amber-500/20 active:scale-95 border-2 border-amber-400"
               id="hero-download-action"
             >
               <Download size={18} className="text-amber-900" />
-              클라이언트 다운로드 받기
+              클라이언트 다운로드 (12월 10일 다운로드 가능)
             </a>
             <a
               href="#classes"
@@ -1118,11 +1113,11 @@ export default function App() {
             <div className="mt-3 mx-auto w-24 h-1 bg-gradient-to-r from-transparent via-[#dca326] to-transparent" />
             <p className="text-[#20182c] text-sm sm:text-base mt-3 font-bold max-w-xl mx-auto">
               황혼서버 클라이언트를 다운로드하고 모험을 준비하세요.
-              11월 13일 시즌3 정식 오픈(18시 오대기 / 19시 오픈) 전에 미리 설치를 권장합니다.
+              12월 11일 시즌4 정식 오픈 전에 미리 설치를 권장합니다.
             </p>
             <div className="mt-4 inline-flex items-center gap-2.5 bg-amber-100 border-2 border-amber-400 rounded-xl px-6 py-3 text-sm sm:text-base text-amber-950 font-black shadow-sm">
-              <Download size={20} className="shrink-0 text-amber-800" />
-              <span>클라이언트 다운로드 시작 (11월 13일 시즌3 18시 오대기 / 19시 오픈)</span>
+              <Clock size={20} className="shrink-0 text-amber-800" />
+              <span>클라이언트 다운로드: 12월 10일 다운로드 가능 (12월 11일 시즌4 오픈)</span>
             </div>
           </div>
 
@@ -1165,7 +1160,7 @@ export default function App() {
                     ) : (
                       <div className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-black text-sm sm:text-base text-amber-900 bg-amber-100/90 border-2 border-amber-400 shadow-xs cursor-default">
                         <Clock size={18} className="text-amber-800" />
-                        11월 12일 업로드 예정
+                        12월 10일 다운로드 가능
                       </div>
                     )}
                   </div>
@@ -1183,7 +1178,7 @@ export default function App() {
                   </div>
                   <p className="mt-3.5 text-sm sm:text-base font-black text-amber-950 flex items-center justify-center gap-2">
                     <span className="text-rose-600 font-black">💡</span>
-                    <span>위 다운로드 링크(FileKiwi)를 통해 클라이언트(2.3 GB)를 다운로드하신 후 오픈 전에 미리 설치해 주세요.</span>
+                    <span>클라이언트는 12월 10일부터 다운로드 가능합니다. 오픈(12월 11일) 전에 미리 다운로드하여 설치해 주세요.</span>
                   </p>
                 </div>
               </div>
