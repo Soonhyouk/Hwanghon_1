@@ -1291,10 +1291,16 @@ export default function App() {
               커뮤니티사이트 5개 홍보 → 홍보보상상자
             </p>
 
-            <div className="bg-amber-100 border-2 border-amber-300 rounded-2xl p-5 text-center text-xs sm:text-sm space-y-2 shadow-xs">
+            <div className="bg-amber-100 border-2 border-amber-300 rounded-2xl p-5 text-center text-xs sm:text-sm space-y-3 shadow-xs">
               <p className="text-amber-950 font-black leading-relaxed">
                 하루에 사이트 5곳에 홍보하시고 운영자에게 개인텔레(@Twilighthwanghon)로 스크린샷을 보내주시면 확인 후 <span className="text-amber-800 font-black underline decoration-amber-500 decoration-2">홍보보상상자</span>를 지급해드립니다.
               </p>
+              <div className="pt-2.5 border-t border-amber-300/80">
+                <div className="inline-block px-4 py-2.5 rounded-xl bg-rose-100 border-2 border-rose-400 text-rose-950 text-xs sm:text-sm font-black leading-relaxed shadow-xs space-y-1">
+                  <p>🎉 12월 7일부터 12월 11 오픈까지 홍보하시는 분들에게 오픈 후 홍보상자 2배 지급 이벤트 중!!!</p>
+                  <p className="text-rose-900 font-extrabold">홍보 후 스크린샷 혹은 주소를 위 텔레그램주소로 보내주세요</p>
+                </div>
+              </div>
             </div>
           </div>
 
