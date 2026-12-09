@@ -42,8 +42,6 @@ import charFemaleMage from "./assets/images/char_female_mage_1787297824479.jpg";
 import charPrinceKnight from "./assets/images/char_prince_knight_1787300975262.jpg";
 // @ts-ignore
 import charFemaleKnight from "./assets/images/char_female_knight_1787300989342.jpg";
-// @ts-ignore
-import downloadGuideImg from "./assets/images/filekiwi_download_guide.svg";
 
 // Types
 interface Notice {
@@ -306,10 +304,11 @@ interface DownloadItem {
 const DOWNLOAD_LINKS: DownloadItem[] = [
   {
     label: "클라이언트 종합 다운로드",
-    size: "2.3 GB",
+    url: "https://sendanywhe.re/89AGOFYK",
+    size: "2.15 GB",
     primary: true,
-    speed: "초고속 클라우드 다운로드 (12월 10일 오픈 예정)",
-    availability: "12월 10일 다운로드 가능"
+    speed: "초고속 클라우드 다운로드 (SendAnywhere)",
+    availability: "다운로드 가능"
   },
 ];
 
@@ -654,12 +653,14 @@ export default function App() {
             className="flex flex-col sm:flex-row justify-center gap-3.5 mb-10"
           >
             <a
-              href="#download"
+              href="https://sendanywhe.re/89AGOFYK"
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center justify-center gap-2.5 px-6 py-3.5 font-black text-sm sm:text-base rounded-xl bg-gradient-to-r from-[#ffe082] via-[#f5be38] to-[#d49818] text-[#1e1302] hover:brightness-105 transition-all shadow-lg shadow-amber-500/20 active:scale-95 border-2 border-amber-400"
               id="hero-download-action"
             >
               <Download size={18} className="text-amber-900" />
-              클라이언트 다운로드 (12월 10일 다운로드 가능)
+              클라이언트 다운로드 받기
             </a>
             <a
               href="#classes"
@@ -1122,8 +1123,8 @@ export default function App() {
               12월 11일 18시 오픈대기 19시 시즌4 오픈 전에 미리 설치를 권장합니다.
             </p>
             <div className="mt-4 inline-flex items-center gap-2.5 bg-amber-100 border-2 border-amber-400 rounded-xl px-6 py-3 text-sm sm:text-base text-amber-950 font-black shadow-sm">
-              <Clock size={20} className="shrink-0 text-amber-800" />
-              <span>클라이언트 다운로드: 12월 10일 다운로드 가능 (12월 11일 18시 오픈대기 19시 시즌4 오픈!!)</span>
+              <Download size={20} className="shrink-0 text-amber-800" />
+              <span>클라이언트 다운로드 시작 (12월 11일 18시 오픈대기 19시 시즌4 오픈!!)</span>
             </div>
           </div>
 
@@ -1174,17 +1175,17 @@ export default function App() {
 
                 {/* Download Guide Image & Instruction */}
                 <div className="p-5 sm:p-6 bg-white border-2 border-amber-200/90 rounded-2xl shadow-sm text-center">
-                  <div className="max-w-xl mx-auto rounded-xl overflow-hidden border border-slate-200 bg-white p-2 sm:p-3 shadow-xs">
+                  <div className="max-w-md mx-auto rounded-xl overflow-hidden border border-slate-200 bg-white p-2 sm:p-3 shadow-xs">
                     <img
-                      src={downloadGuideImg}
-                      alt="다운로드 진행 아이콘 안내"
+                      src="/assets/aistudio/image_76344142.png"
+                      alt="SendAnywhere 클라이언트 다운로드 안내"
                       className="w-full h-auto object-contain mx-auto"
                       referrerPolicy="no-referrer"
                     />
                   </div>
                   <p className="mt-3.5 text-sm sm:text-base font-black text-amber-950 flex items-center justify-center gap-2">
                     <span className="text-rose-600 font-black">💡</span>
-                    <span>클라이언트는 12월 10일부터 다운로드 가능합니다. 오픈(12월 11일 18시 오픈대기 / 19시 오픈) 전에 미리 다운로드하여 설치해 주세요.</span>
+                    <span>위 다운로드 링크(SendAnywhere)에서 빨간색 [받기] 버튼을 눌러 클라이언트(2.15 GB)를 다운로드하신 후 오픈 전에 미리 설치해 주세요.</span>
                   </p>
                 </div>
               </div>
