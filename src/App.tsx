@@ -353,6 +353,12 @@ const PROMO_SITES = [
     name: "투데이팝 자유게시판",
     url: "https://todaypop.net/freeboard",
     desc: "투데이팝 자유게시판 및 홍보"
+  },
+  {
+    id: 5,
+    name: "프리즘서버",
+    url: "https://linprismserver.com/",
+    desc: "리니지 프리서버 정보 및 홍보 게시판"
   }
 ];
 
@@ -1346,10 +1352,14 @@ export default function App() {
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto">
-              {PROMO_SITES.map((site) => (
+              {PROMO_SITES.map((site, idx) => (
                 <div
                   key={site.id}
-                  className="p-4 sm:p-5 rounded-2xl border-2 border-amber-200/90 bg-white hover:border-amber-400 transition-all shadow-md shadow-amber-900/5 flex flex-col justify-between"
+                  className={`p-4 sm:p-5 rounded-2xl border-2 border-amber-200/90 bg-white hover:border-amber-400 transition-all shadow-md shadow-amber-900/5 flex flex-col justify-between ${
+                    PROMO_SITES.length % 2 === 1 && idx === PROMO_SITES.length - 1
+                      ? "sm:col-span-2 sm:w-[calc(50%-0.5rem)] sm:mx-auto"
+                      : ""
+                  }`}
                 >
                   <div>
                     <div className="flex items-center gap-2.5 mb-1.5">
