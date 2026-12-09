@@ -1173,6 +1173,39 @@ export default function App() {
                   </div>
                 </div>
 
+                {link.url && (
+                  <div className="p-4 sm:p-5 rounded-2xl bg-rose-50 border-2 border-rose-300 shadow-sm text-center space-y-2.5">
+                    <p className="text-sm sm:text-base font-black text-rose-900">
+                      ⚠️ 주의! 다운로드 링크가 연결이 안되는 경우
+                    </p>
+                    <div className="flex flex-col sm:flex-row items-center justify-center gap-2">
+                      <code className="px-3.5 py-1.5 rounded-lg bg-white border border-rose-300 font-mono text-xs sm:text-sm font-black text-rose-950 select-all break-all">
+                        {link.url}
+                      </code>
+                      <button
+                        type="button"
+                        onClick={() => handleCopyUrl(link.url!, 999)}
+                        className="inline-flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-black text-xs sm:text-sm transition-colors shadow-xs active:scale-95 cursor-pointer shrink-0"
+                      >
+                        {copiedUrlIndex === 999 ? (
+                          <>
+                            <Check size={14} />
+                            <span>복사됨!</span>
+                          </>
+                        ) : (
+                          <>
+                            <Copy size={14} />
+                            <span>주소 복사</span>
+                          </>
+                        )}
+                      </button>
+                    </div>
+                    <p className="text-xs sm:text-sm font-extrabold text-rose-950">
+                      이 주소를 인터넷 주소창에 복사붙여넣기 후 다운로드 하시면 됩니다.
+                    </p>
+                  </div>
+                )}
+
                 {/* Download Guide Image & Instruction */}
                 <div className="p-5 sm:p-6 bg-white border-2 border-amber-200/90 rounded-2xl shadow-sm text-center">
                   <div className="max-w-md mx-auto rounded-xl overflow-hidden border border-slate-200 bg-white p-2 sm:p-3 shadow-xs">
