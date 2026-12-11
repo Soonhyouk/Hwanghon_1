@@ -615,7 +615,7 @@ export default function App() {
             className="text-3xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-[1.25] mb-6 text-[#110e17]"
             style={{ fontFamily: "'Noto Serif KR', serif" }}
           >
-            황혼서버 반하자.지향,<br />
+            황혼서버 극하자.지향,<br />
             <span className="bg-gradient-to-r from-[#9b6805] via-[#d49611] to-[#a36f07] bg-clip-text text-transparent drop-shadow-xs font-black">
               노력과 시간이 미래를 바꾼다.
             </span>
