@@ -304,7 +304,7 @@ interface DownloadItem {
 const DOWNLOAD_LINKS: DownloadItem[] = [
   {
     label: "클라이언트 종합 다운로드",
-    url: "https://sendanywhe.re/88HGQWDQ",
+    url: "https://sendanywhe.re/1613UFIJ",
     size: "2.15 GB",
     primary: true,
     speed: "초고속 클라우드 다운로드 (SendAnywhere)",
@@ -653,7 +653,7 @@ export default function App() {
             className="flex flex-col sm:flex-row justify-center gap-3.5 mb-10"
           >
             <a
-              href="https://sendanywhe.re/88HGQWDQ"
+              href="https://sendanywhe.re/1613UFIJ"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2.5 px-6 py-3.5 font-black text-sm sm:text-base rounded-xl bg-gradient-to-r from-[#ffe082] via-[#f5be38] to-[#d49818] text-[#1e1302] hover:brightness-105 transition-all shadow-lg shadow-amber-500/20 active:scale-95 border-2 border-amber-400"
