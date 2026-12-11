@@ -303,34 +303,10 @@ interface DownloadItem {
 
 const DOWNLOAD_LINKS: DownloadItem[] = [
   {
-    label: "1. 클라이언트 다운로드",
-    url: "https://sendanywhe.re/4135NVOW",
+    label: "클라이언트 종합 다운로드",
+    url: "https://sendanywhe.re/88HGQWDQ",
     size: "2.15 GB",
     primary: true,
-    speed: "초고속 클라우드 다운로드 (SendAnywhere)",
-    availability: "다운로드 가능"
-  },
-  {
-    label: "2. 클라이언트 다운로드",
-    url: "https://sendanywhe.re/89AGOFYK",
-    size: "2.15 GB",
-    primary: false,
-    speed: "초고속 클라우드 다운로드 (SendAnywhere)",
-    availability: "다운로드 가능"
-  },
-  {
-    label: "3. 클라이언트 다운로드",
-    url: "https://sendanywhe.re/57NBYTAM",
-    size: "2.15 GB",
-    primary: false,
-    speed: "초고속 클라우드 다운로드 (SendAnywhere)",
-    availability: "다운로드 가능"
-  },
-  {
-    label: "4. 클라이언트 다운로드",
-    url: "https://sendanywhe.re/3455TOGV",
-    size: "2.15 GB",
-    primary: false,
     speed: "초고속 클라우드 다운로드 (SendAnywhere)",
     availability: "다운로드 가능"
   },
@@ -677,7 +653,7 @@ export default function App() {
             className="flex flex-col sm:flex-row justify-center gap-3.5 mb-10"
           >
             <a
-              href="https://sendanywhe.re/4135NVOW"
+              href="https://sendanywhe.re/88HGQWDQ"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center justify-center gap-2.5 px-6 py-3.5 font-black text-sm sm:text-base rounded-xl bg-gradient-to-r from-[#ffe082] via-[#f5be38] to-[#d49818] text-[#1e1302] hover:brightness-105 transition-all shadow-lg shadow-amber-500/20 active:scale-95 border-2 border-amber-400"
@@ -1146,39 +1122,33 @@ export default function App() {
               황혼서버 클라이언트를 다운로드하고 모험을 준비하세요.
               12월 11일 18시 오픈대기 19시 시즌4 오픈 전에 미리 설치를 권장합니다.
             </p>
-            <div className="mt-4 flex flex-col items-center gap-2.5">
-              <div className="inline-flex items-center gap-2.5 bg-amber-100 border-2 border-amber-400 rounded-xl px-6 py-3 text-sm sm:text-base text-amber-950 font-black shadow-sm">
-                <Download size={20} className="shrink-0 text-amber-800" />
-                <span>클라이언트 다운로드 시작 (12월 11일 18시 오픈대기 19시 시즌4 오픈!!)</span>
-              </div>
-              <p className="inline-block px-5 py-2 rounded-xl bg-emerald-100 border-2 border-emerald-400 text-emerald-950 text-sm sm:text-base font-black shadow-xs">
-                ✅ 아무 링크나 들어가셔서 다운 받으시면 됩니다
-              </p>
+            <div className="mt-4 inline-flex items-center gap-2.5 bg-amber-100 border-2 border-amber-400 rounded-xl px-6 py-3 text-sm sm:text-base text-amber-950 font-black shadow-sm">
+              <Download size={20} className="shrink-0 text-amber-800" />
+              <span>클라이언트 다운로드 시작 (12월 11일 18시 오픈대기 19시 시즌4 오픈!!)</span>
             </div>
           </div>
 
           <div className="mb-10 space-y-4" id="download-actions-list">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {DOWNLOAD_LINKS.map((link, idx) => (
+            {DOWNLOAD_LINKS.map((link, idx) => (
+              <div key={idx} className="space-y-4">
                 <div
-                  key={idx}
-                  className="w-full flex flex-col justify-between p-5 sm:p-6 rounded-2xl border-2 border-amber-300 bg-white text-left relative overflow-hidden shadow-md shadow-amber-900/5 gap-4 hover:border-amber-400 transition-all"
+                  className="w-full flex flex-col sm:flex-row sm:items-center justify-between p-6 sm:p-8 rounded-2xl border-2 border-amber-300 bg-white text-left relative overflow-hidden shadow-md shadow-amber-900/5 gap-6 hover:border-amber-400 transition-all"
                 >
-                  <div className="flex items-start gap-3.5 relative z-10">
-                    <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-amber-200 to-amber-300 border-2 border-amber-400 flex items-center justify-center shrink-0 text-amber-950 font-black text-lg shadow-xs">
-                      {idx + 1}
+                  <div className="flex items-center gap-4 relative z-10">
+                    <div className="w-14 h-14 rounded-2xl bg-amber-100 border-2 border-amber-300 flex items-center justify-center shrink-0 text-amber-900 shadow-xs">
+                      <Download size={28} />
                     </div>
-                    <div className="min-w-0">
+                    <div>
                       <div className="flex items-center gap-2 flex-wrap">
-                        <span className="font-black text-base sm:text-lg text-[#110e17]">
+                        <span className="font-black text-lg sm:text-xl text-[#110e17]">
                           {link.label}
                         </span>
-                        <span className="text-[11px] font-black px-2 py-0.5 rounded-md bg-amber-100 text-amber-950 border border-amber-300">
+                        <span className="text-xs font-black px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-950 border border-amber-300">
                           {link.availability}
                         </span>
                       </div>
-                      <p className="text-xs text-[#20182c] font-bold mt-1">
-                        {link.speed} • {link.size}
+                      <p className="text-sm text-[#20182c] font-bold mt-1">
+                        {link.speed} • 파일 용량: {link.size}
                       </p>
                       {link.url && (
                         <p className="text-xs font-mono font-bold text-amber-900 mt-1 break-all select-all">
@@ -1187,91 +1157,80 @@ export default function App() {
                       )}
                     </div>
                   </div>
-                  <div className="flex items-center gap-2 relative z-10 pt-2 border-t border-amber-100">
+                  <div className="flex items-center gap-2.5 relative z-10 shrink-0">
                     {link.url ? (
                       <>
                         <a
                           href={link.url}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-black text-sm text-amber-950 bg-gradient-to-r from-amber-300 via-amber-400 to-amber-300 hover:from-amber-400 hover:to-amber-500 border-2 border-amber-500 shadow-sm hover:shadow-md active:scale-95 transition-all"
+                          className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-black text-sm sm:text-base text-amber-950 bg-gradient-to-r from-amber-300 via-amber-400 to-amber-300 hover:from-amber-400 hover:to-amber-500 border-2 border-amber-500 shadow-md hover:shadow-lg active:scale-95 transition-all"
                         >
-                          <Download size={16} className="text-amber-950" />
-                          {idx + 1}번 링크 다운로드
-                          <ExternalLink size={14} className="opacity-80" />
+                          <Download size={18} className="text-amber-950" />
+                          다운로드 받기
+                          <ExternalLink size={15} className="opacity-80" />
                         </a>
                         <button
                           type="button"
                           onClick={() => handleCopyUrl(link.url!, 1000 + idx)}
-                          className="inline-flex items-center justify-center gap-1.5 px-3.5 py-3 rounded-xl bg-slate-50 hover:bg-slate-100 border-2 border-slate-300 text-slate-800 font-black text-xs transition-colors shrink-0 active:scale-95 cursor-pointer"
+                          className="inline-flex items-center justify-center gap-1.5 px-4 py-3.5 rounded-xl bg-slate-50 hover:bg-slate-100 border-2 border-slate-300 text-slate-800 font-black text-xs sm:text-sm transition-colors shrink-0 active:scale-95 cursor-pointer"
                         >
                           {copiedUrlIndex === 1000 + idx ? (
                             <>
-                              <Check size={14} className="text-emerald-600" />
+                              <Check size={15} className="text-emerald-600" />
                               <span className="text-emerald-700">복사됨!</span>
                             </>
                           ) : (
                             <>
-                              <Copy size={14} className="text-slate-600" />
+                              <Copy size={15} className="text-slate-600" />
                               <span>복사</span>
                             </>
                           )}
                         </button>
                       </>
                     ) : (
-                      <div className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-black text-sm text-amber-900 bg-amber-100/90 border-2 border-amber-400 shadow-xs cursor-default">
-                        <Clock size={16} className="text-amber-800" />
+                      <div className="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl font-black text-sm sm:text-base text-amber-900 bg-amber-100/90 border-2 border-amber-400 shadow-xs cursor-default">
+                        <Clock size={18} className="text-amber-800" />
                         업로드 예정
                       </div>
                     )}
                   </div>
                 </div>
-              ))}
-            </div>
 
-            {/* Fallback Copy Notice */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-rose-50 border-2 border-rose-300 shadow-sm text-center space-y-3">
-              <p className="text-sm sm:text-base font-black text-rose-900">
-                ⚠️ 주의! 다운로드 링크가 연결이 안되는 경우
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 max-w-2xl mx-auto">
-                {DOWNLOAD_LINKS.map((link, idx) =>
-                  link.url ? (
-                    <div
-                      key={idx}
-                      className="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-white border border-rose-300"
-                    >
-                      <div className="flex items-center gap-2 min-w-0">
-                        <span className="font-black text-xs text-rose-900 shrink-0">{idx + 1}.</span>
-                        <code className="font-mono text-xs font-black text-rose-950 select-all truncate">
-                          {link.url}
-                        </code>
-                      </div>
+                {link.url && (
+                  <div className="p-4 sm:p-5 rounded-2xl bg-rose-50 border-2 border-rose-300 shadow-sm text-center space-y-2.5">
+                    <p className="text-sm sm:text-base font-black text-rose-900">
+                      ⚠️ 주의! 다운로드 링크가 연결이 안되는 경우
+                    </p>
+                    <div className="flex flex-col sm:flex-row items-center justify-center gap-2">
+                      <code className="px-3.5 py-1.5 rounded-lg bg-white border border-rose-300 font-mono text-xs sm:text-sm font-black text-rose-950 select-all break-all">
+                        {link.url}
+                      </code>
                       <button
                         type="button"
                         onClick={() => handleCopyUrl(link.url!, 2000 + idx)}
-                        className="inline-flex items-center justify-center gap-1 px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-black text-xs transition-colors shadow-xs active:scale-95 cursor-pointer shrink-0"
+                        className="inline-flex items-center justify-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-black text-xs sm:text-sm transition-colors shadow-xs active:scale-95 cursor-pointer shrink-0"
                       >
                         {copiedUrlIndex === 2000 + idx ? (
                           <>
-                            <Check size={12} />
+                            <Check size={14} />
                             <span>복사됨!</span>
                           </>
                         ) : (
                           <>
-                            <Copy size={12} />
-                            <span>복사</span>
+                            <Copy size={14} />
+                            <span>주소 복사</span>
                           </>
                         )}
                       </button>
                     </div>
-                  ) : null
+                    <p className="text-xs sm:text-sm font-extrabold text-rose-950">
+                      이 주소를 인터넷 주소창에 복사붙여넣기 후 다운로드 하시면 됩니다.
+                    </p>
+                  </div>
                 )}
               </div>
-              <p className="text-xs sm:text-sm font-extrabold text-rose-950">
-                위 주소 중 하나를 인터넷 주소창에 복사붙여넣기 후 다운로드 하시면 됩니다. (아무 링크나 들어가셔서 다운 받으시면 됩니다)
-              </p>
-            </div>
+            ))}
 
             {/* Download Guide Image & Instruction */}
             <div className="p-5 sm:p-6 bg-white border-2 border-amber-200/90 rounded-2xl shadow-sm text-center">
